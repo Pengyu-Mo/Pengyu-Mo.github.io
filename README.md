@@ -6,17 +6,17 @@ Personal academic website of Pengyu Mo, built with [Jekyll](https://jekyllrb.com
 
 ## Where to edit
 
-| What                     | File(s)                                                           |
-| ------------------------ | ----------------------------------------------------------------- |
-| Name, site description   | `_config.yml` (top of the file)                                   |
-| About page / bio         | `_pages/about.md`                                                 |
-| Profile photo            | `assets/img/prof_pic.jpg` (replace the file, keep the name)       |
-| Publications             | `_bibliography/papers.bib` (BibTeX; `selected={true}` shows on home) |
-| Publication thumbnails   | `assets/img/publication_preview/` (referenced by `preview={...}`) |
-| CV page                  | `_data/cv.yml`; PDF link in `_pages/cv.md`                        |
-| Social links / email     | `_data/socials.yml`                                               |
-| News items on home page  | `_news/*.md`                                                      |
-| Show/hide a nav item     | `nav: true/false` in the page's front matter under `_pages/`      |
+| What                    | File(s)                                                              |
+| ----------------------- | -------------------------------------------------------------------- |
+| Name, site description  | `_config.yml` (top of the file)                                      |
+| About page / bio        | `_pages/about.md`                                                    |
+| Profile photo           | `assets/img/prof_pic.jpg` (replace the file, keep the name)          |
+| Publications            | `_bibliography/papers.bib` (BibTeX; `selected={true}` shows on home) |
+| Publication thumbnails  | `assets/img/publication_preview/` (referenced by `preview={...}`)    |
+| CV page                 | `_data/cv.yml`; PDF link in `_pages/cv.md`                           |
+| Social links / email    | `_data/socials.yml`                                                  |
+| News items on home page | `_news/*.md`                                                         |
+| Show/hide a nav item    | `nav: true/false` in the page's front matter under `_pages/`         |
 
 Pages such as blog, projects, talks, teaching and repositories are kept but hidden
 (`nav: false`). Flip the flag to turn one on.

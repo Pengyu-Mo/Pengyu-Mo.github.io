@@ -19,7 +19,6 @@ announcements:
   enabled: false # set to true to show the news section (items live in _news/)
   scrollable: true # adds a vertical scroll bar if there are too many news items
   limit: 5 # leave blank to include all the news in the `_news` folder
-
 ---
 
 I am a Master's student in Electrical Engineering at [Stanford University](https://www.stanford.edu/), working as a graduate research assistant in the [Stanford Vision and Learning Lab](https://svl.stanford.edu/) with [Prof. Jiajun Wu](https://jiajunwu.com/) and [Prof. Karen Liu](https://profiles.stanford.edu/c-karen-liu).

@@ -166,9 +166,9 @@
     {% endif %}
     {% assign entryyear = '' %}
     {% comment %}
-    {% if entry.year %}
-      {% capture entryyear %}{{ " " }}{{ entry.year }}{% endcapture %}
-    {% endif %}
+      {% if entry.year %}
+        {% capture entryyear %}{{ " " }}{{ entry.year }}{% endcapture %}
+      {% endif %}
     {% endcomment %}
     {% if entry.location %}
       {% capture entrytype %}{{ entrytype }}{{ ", " }}{{ entry.location }}{% endcapture %}
@@ -209,9 +209,7 @@
         <a href="https://hal.science/{{ entry.hal }}" class="btn btn-sm z-depth-0" role="button">HAL</a>
       {% endif %}
       {% if entry.openreview %}
-        <a href="{{ entry.openreview }}" class="btn btn-sm z-depth-0" role="button">
-           OpenReview
-        </a>
+        <a href="{{ entry.openreview }}" class="btn btn-sm z-depth-0" role="button"> OpenReview </a>
       {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}

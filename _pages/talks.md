@@ -11,7 +11,7 @@ nav_order: 4
 
 ## Upcoming Talks
 
-*No upcoming talks scheduled at the moment.*
+_No upcoming talks scheduled at the moment._
 
 ---
 
@@ -20,10 +20,10 @@ nav_order: 4
 ### 2025
 
 **TODO: Talk title**  
-*TODO: Seminar / Workshop name*  
+_TODO: Seminar / Workshop name_  
 TODO: Venue, City  
 TODO: Month Year
 
 ---
 
-*If you would like to invite me to give a talk, please feel free to [contact me](mailto:TODO@example.com).*
+_If you would like to invite me to give a talk, please feel free to [contact me](mailto:TODO@example.com)._
