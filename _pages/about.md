@@ -31,6 +31,4 @@ Outside of research, I enjoy working out, jiu-jitsu, snowboarding, and basketbal
 
 Email: pengyumo [AT] stanford.edu
 
-**Feel free to contact me for research collaborations or just to chat!**
-
 ---
