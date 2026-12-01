@@ -9,8 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Stanford Vision and Learning Lab</p>
-    <p>Stanford University</p>
+    <p>353 Jane Stanford Way</p>
     <p>Stanford, CA 94305</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
