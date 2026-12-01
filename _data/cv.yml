@@ -3,12 +3,12 @@
 # Replace every TODO with your own information. Delete entries you do not need.
 cv:
   name: Pengyu Mo
-  label: TODO # e.g. Ph.D. Student, M.S. Student, Research Engineer
-  email: TODO@example.com
+  label: M.S. Student in Electrical Engineering
+  email: pengyumo@stanford.edu
   phone: # optional, e.g. +1 (xxx)-xxx-xxxx
-  location: TODO City, Country
+  location: Stanford, California
   image: ""
-  # summary: TODO one or two sentences summarizing who you are and what you work on.
+  summary: M.S. student in Electrical Engineering at Stanford University and graduate research assistant in the Stanford Vision and Learning Lab. Research on humanoid whole-body loco-manipulation, control, and sim-to-real transfer.
 
   social_networks:
     - network: Google Scholar
@@ -20,33 +20,33 @@ cv:
 
   sections:
     Education:
-      - institution: TODO University
-        location: TODO City, Country
-        url: https://example.com
-        area: TODO Major / Field
-        studyType: TODO Degree (e.g. M.S.)
-        start_date: 2024-09
+      - institution: Stanford University
+        location: Stanford, California, USA
+        url: https://www.stanford.edu/
+        area: Electrical Engineering
+        studyType: M.S.
+        start_date: 2025-09 # TODO: check
         end_date: Now
-        # logo: assets/img/cv/your-school.png # optional: drop a logo into assets/img/cv/
+        # logo: assets/img/cv/stanford.png # optional: drop a logo into assets/img/cv/
 
-      - institution: TODO University
-        location: TODO City, Country
-        url: https://example.com
-        area: TODO Major / Field
-        studyType: TODO Degree (e.g. B.S.)
-        start_date: 2020-09
-        end_date: 2024-06
+      - institution: Georgia Institute of Technology
+        location: Atlanta, Georgia, USA
+        url: https://www.gatech.edu/
+        area: Computer Engineering
+        studyType: B.S.
+        start_date: 2021-08 # TODO: check
+        end_date: 2025-05 # TODO: check
 
     Experience:
-      - company: TODO Company or Lab
-        position: TODO Position
-        location: TODO City, Country
-        start_date: 2025-06
+      - company: Stanford Vision and Learning Lab, Stanford University
+        position: Graduate Research Assistant
+        location: Stanford, California, USA
+        start_date: 2025-09 # TODO: check
         end_date: Present
-        # logo: assets/img/cv/your-company.png
+        # logo: assets/img/cv/svl.png
         highlights:
-          - "TODO: what you did"
-          - "TODO: what the impact was"
+          - "Advised by Prof. Jiajun Wu and Prof. Karen Liu"
+          - "Humanoid whole-body loco-manipulation, control, and sim-to-real transfer"
 
     Awards:
       - title: TODO Award name

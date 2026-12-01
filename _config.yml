@@ -8,9 +8,8 @@ middle_name:
 last_name: Mo
 contact_note: >
   Feel free to reach out via email for research collaborations or chat.
-# TODO: one-sentence description of yourself (used for SEO / link previews)
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal website of Pengyu Mo.
+  M.S. Student in Electrical Engineering at Stanford University. Research on humanoid whole-body loco-manipulation, control, and sim-to-real transfer.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
