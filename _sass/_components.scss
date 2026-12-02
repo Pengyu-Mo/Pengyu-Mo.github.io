@@ -74,6 +74,25 @@ ul.task-list input[type="checkbox"] {
   margin-left: 1rem;
 }
 
+// Smaller social icons shown under the profile photo (see _layouts/about.liquid)
+.profile .social.profile-social {
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+
+  .contact-icons {
+    font-size: 1.6rem;
+
+    a {
+      padding: 0 0.35rem;
+
+      img {
+        width: 1.3rem;
+        height: 1.3rem;
+      }
+    }
+  }
+}
+
 .profile.float-left {
   margin-right: 1rem;
 }
