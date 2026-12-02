@@ -1,18 +1,15 @@
 # This file drives the /cv/ page (cv_format: rendercv in _pages/cv.md).
-# It is also used by the "Render a CV" GitHub Action (RenderCV) to generate a PDF.
-# Replace every TODO with your own information. Delete entries you do not need.
+# Keep it in sync with assets/pdf/Pengyu_Mo_CV.pdf.
 cv:
   name: Pengyu Mo
   label: M.S. Student in Electrical Engineering
   email: pengyumo@stanford.edu
-  phone: # optional, e.g. +1 (xxx)-xxx-xxxx
+  phone:
   location: Stanford, California
   image: ""
-  summary: M.S. student in Electrical Engineering at Stanford University and graduate research assistant in the Stanford Vision and Learning Lab. Research on humanoid whole-body loco-manipulation, control, and sim-to-real transfer.
+  summary: M.S. student in Electrical Engineering at Stanford University and graduate research assistant in the Stanford Vision and Learning Lab, advised by Prof. Jiajun Wu and Prof. Karen Liu. Research on humanoid whole-body loco-manipulation, control, and sim-to-real transfer.
 
   social_networks:
-    - network: Google Scholar
-      username: # TODO: your Google Scholar ID
     - network: GitHub
       username: Pengyu-Mo
     - network: LinkedIn
@@ -21,35 +18,181 @@ cv:
   sections:
     Education:
       - institution: Stanford University
-        location: Stanford, California, USA
+        location: Stanford, CA, USA
         url: https://www.stanford.edu/
         area: Electrical Engineering
         studyType: M.S.
-        start_date: 2025-09 # TODO: check
-        end_date: Now
-        # logo: assets/img/cv/stanford.png # optional: drop a logo into assets/img/cv/
+        start_date: 2025-09
+        end_date: 2027-06 (Expected)
+        highlights:
+          - "GPA: 4.133/4.3"
 
       - institution: Georgia Institute of Technology
-        location: Atlanta, Georgia, USA
+        location: Atlanta, GA, USA
         url: https://www.gatech.edu/
-        area: Computer Engineering
+        area: Computer Engineering (Minor in Robotics)
         studyType: B.S.
-        start_date: 2021-08 # TODO: check
-        end_date: 2025-05 # TODO: check
+        start_date: 2022-08
+        end_date: 2024-12
+        highlights:
+          - "GPA: 3.97/4.0"
+          - "Faculty Honors: Fall 2022 - Fall 2023, Fall 2024; Dean's List: Spring 2024"
+
+      - institution: University of Wisconsin - Madison (Transferred)
+        location: Madison, WI, USA
+        url: https://www.wisc.edu/
+        area: Computer Engineering & Computer Science (Minor in Math)
+        studyType: Undergraduate
+        start_date: 2020-09
+        end_date: 2022-05
+        highlights:
+          - "GPA: 3.938/4.0"
+          - "Dean's List: Fall 2020 - Spring 2022"
 
     Experience:
-      - company: Stanford Vision and Learning Lab, Stanford University
-        position: Graduate Research Assistant
-        location: Stanford, California, USA
-        start_date: 2025-09 # TODO: check
+      - company: Stanford Vision and Learning Lab (SVL), Stanford University
+        position: Graduate Research Assistant (Advisors - Prof. Jiajun Wu & Prof. Karen Liu)
+        location: Stanford, CA
+        start_date: 2025-09
         end_date: Present
-        # logo: assets/img/cv/svl.png
+        url: https://svl.stanford.edu/
+        summary: "**Large-scale Humanoid Robot Behavior Benchmarking**"
         highlights:
-          - "Advised by Prof. Jiajun Wu and Prof. Karen Liu"
-          - "Humanoid whole-body loco-manipulation, control, and sim-to-real transfer"
+          - "Leading the research project to develop a large-scale humanoid whole-body loco-manipulation benchmark in Isaac Sim and MuJoCo with an agentic task generation pipeline and Sim2Real transfer capabilities."
+          - "Designed a whole-body teleoperation system using PICO VR and motion trackers to collect loco-manipulation data, achieving real-time high quality rendering at 50 Hz and physics simulation at 1,000 Hz."
+          - "Created 50 tasks in five realistic scenes, including house, supermarket, restaurant, office, and warehouse."
+          - "Benchmarked visuomotor, VLA, WAM, and agentic policies such as DP, ACT, GR00T, Pi-0.5, Psi-0, DreamZero, Astra, etc."
+
+      - company: Sony Corporation of America
+        position: Research Intern
+        location: San Mateo, CA
+        start_date: 2026-06
+        end_date: 2026-11
+        summary: "**Generalized Humanoid Whole-Body Controllers**"
+        highlights:
+          - "Trained a unified physics-based controller for agentic whole-body control across diverse terrains using Residual Force Control (RFC), MaskedMimic, and a large-scale human motion dataset in Isaac Lab."
+          - "Created a humanoid-object interaction motion data synthesis pipeline using optimization and AI agents to generate motion data and target object trajectories using reference data from OMOMO and GRAB and objects from Objaverse."
+
+      - company: Stanford ILIAD Lab, Stanford University
+        position: Graduate Research Assistant (Advisor - Prof. Dorsa Sadigh)
+        location: Stanford, CA
+        start_date: 2025-09
+        end_date: 2026-05
+        url: https://iliad.stanford.edu/
+        summary: "**Code-As-Policy Autonomous Data Collection Platform**"
+        highlights:
+          - "Developed an autonomous robot data-collection platform for targeted data acquisition, enabling fine-tuning of VLMs and camera-conditioned video generation models on challenging out-of-distribution tasks."
+          - "Designed a code-as-policy whole-body controller using pretrained LMMs for TidyBot++, enabling autonomous navigation, arm manipulation, and multimodal data recording during embodied data-collection runs."
+
+      - company: Georgia Tech RICAL Lab
+        position: Undergraduate Research Assistant (Advisor - Prof. Yong K. Cho)
+        location: Atlanta, GA
+        start_date: 2023-09
+        end_date: 2024-12
+        summary: "**Lightweight Organized LiDAR SLAM**"
+        highlights:
+          - "Developed a robust LiDAR-based SLAM algorithm with frame-to-global map matching and organized scans."
+          - "Designed and implemented a novel deskewing algorithm for point clouds with a real-time LiDAR and IMU sensor data synchronization mechanism using Eigen3 and PCL in C++, with millisecond-scale processing latency."
+
+      - company: The Safe Trips in a Connected Transportation Network Project, Georgia Tech
+        position: Undergraduate Research Assistant (Advisor - Prof. Randall L. Guensler)
+        location: Atlanta, GA
+        start_date: 2023-08
+        end_date: 2024-12
+        summary: "**Sidewalk ADA Design and Anomaly Condition Assessment Using GoPro**"
+        highlights:
+          - "Developed a sidewalk quality assessment and ADA anomaly detection algorithm using online unsupervised learning in Python, trained on IMU data to pinpoint areas necessitating specific road repair interventions."
+          - "Integrated Incremental Gaussian Mixture Model and DBSCAN to classify and segment data into anomalies with severity levels."
+
+      - company: Georgia Tech Dynamics and Control Systems Lab
+        position: Undergraduate Research Assistant (Advisor - Prof. Panagiotis Tsiotras)
+        location: Atlanta, GA
+        start_date: 2024-01
+        end_date: 2024-05
+        summary: "**Time-Minimum Trajectory Generation for Race Cars**"
+        highlights:
+          - "Implemented a path planning algorithm for race cars to generate a time-minimum trajectory with nonlinear optimization in Python, with a custom-built Python simulator with visualization and GUI."
+          - "The algorithm minimizes the overall curvature of the path under the constraints of the vehicle dynamics, tire model, and track boundaries."
+
+      - company: Quantum Signal AI (Subsidiary of Ford)
+        position: Research Engineering Intern
+        location: Saline, MI
+        start_date: 2024-05
+        end_date: 2024-08
+        highlights:
+          - "Developed signal parsers for lux sensor, RYCy camera, and dash camera signals through vehicle CAN and LIN buses."
+          - "Developed a vision-based nighttime vehicle headlight detection algorithm using YOLOv8 with transfer learning and classical computer vision methods in OpenCV, achieving an accuracy of over 95%."
+          - "Developed a vision-based light sensor that uses anomaly detection and LSTM to replace the traditional on-vehicle light sensor and cut the additional sensor cost."
+
+      - company: Georgia Tech ECE Department
+        position: Undergraduate Teaching Assistant (Prof. Thomas Collins)
+        location: Atlanta, GA
+        start_date: 2023-01
+        end_date: 2024-12
+        highlights:
+          - "ECE course on MIPS assembly language, C programming, and embedded systems with 2 major projects."
+          - "Mentored over 200 students during open office hours and assisted with grading assignments and lab work."
+
+      - company: UW-Madison Grainger Engineering Design + Innovation Lab (Makerspace)
+        position: Undergraduate Tech Staff
+        location: Madison, WI
+        start_date: 2022-02
+        end_date: 2022-07
+        highlights:
+          - "Assisted students on their prototyping projects, including project design, coding problems, hardware integrations, and tool usage."
+          - "Gave lectures on programming, microcontrollers, circuit design, and the use of prototyping tools."
+
+    Publications:
+      - title: "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence"
+        publisher: "Pengyu Mo*, Po-Yun Cheng*, Chao-Chin Cheng*, Yu-Wei Lin*, Junying Wang, Evans Han, Peter Xu, Shaofeng Yin, Yue Wang, Ruohan Zhang, Yanjie Ze, Karen Liu, Jiajun Wu. Robotics: Science and Systems (RSS), 2027. Under review."
+        date: 2027
+      - title: "WILD: Whole-Body Interaction Learned Beyond Demonstrations"
+        publisher: "Dixuan Lin, Chen Tessler, Pengyu Mo, Yu Ding, Yingruo Fan, Selim Engin, Akira Nakamura, Karen Liu, Guy Tevet. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027. Under review."
+        date: 2027
+      - title: "Overcoming Distribution Shifts with Autonomous Embodied Data Collection"
+        publisher: "Pengyu Mo, Saimai Lau, Jensen Gao, Dorsa Sadigh, Jennifer Grannen. ICRA 2026 Workshop on Beyond Teleoperation: Learning from Diverse Human and Simulation Data. Poster."
+        date: 2026
+      - title: "Robust High-Precision LiDAR Localization in Construction Environments"
+        publisher: "Andrew Yarovoi, Pengyu Mo, Yong K. Cho. International Symposium on Automation and Robotics in Construction (ISARC), 2024. Oral."
+        date: 2024
+      - title: "Sidewalk ADA Design and Anomaly Condition Assessment Using GoPro Vibration Data"
+        publisher: "Pengyu Mo, Geyu Lyu, Huiying Fan, Ziming Liu, Angshuman Guin, Randall Guensler. 27th IEEE International Conference on Intelligent Transportation Systems (ITSC), 2024. Poster."
+        date: 2024
+
+    Projects:
+      - name: Door Opener and Holder Robot for People with Mobility Disabilities
+        summary: "Project Team Lead (Advisor - Prof. Patricio A. Vela), Georgia Tech, Jan 2024 - Dec 2024"
+        highlights:
+          - "Led a team of 5 students to design a cane robot that can automatically open and hold heavily damped doors, enabling a safe and convenient pass for people with mobility disabilities."
+          - "Responsible for the mechanical design and feedback control system design for the robot."
+          - "Awarded Best Overall Capstone Project for Electrical and Computer Engineering with a $1000 prize."
+      - name: Biped Robot
+        summary: "Georgia Tech, Aug 2023 - Dec 2024"
+        highlights:
+          - "Achieved a stable walking gait on a custom-built biped robot using inverse kinematics and trajectory optimization in Python."
 
     Awards:
-      - title: TODO Award name
+      - title: Best Overall Capstone Project, Electrical and Computer Engineering
         date: 2024
-        awarder: TODO Organization
-        summary: TODO one line about the award
+        awarder: Georgia Institute of Technology
+        summary: Door Opener and Holder Robot for People with Mobility Disabilities ($1000 prize)
+      - title: Faculty Honors
+        date: 2022 - 2024
+        awarder: Georgia Institute of Technology
+        summary: Fall 2022 - Fall 2023, Fall 2024
+      - title: Dean's List
+        date: 2020 - 2024
+        awarder: Georgia Institute of Technology / University of Wisconsin - Madison
+        summary: Spring 2024 (Georgia Tech); Fall 2020 - Spring 2022 (UW-Madison)
+
+    Skills:
+      - name: Programming Languages
+        keywords: [Python, C, C++, Java, MATLAB]
+      - name: Machine Learning
+        keywords: [PyTorch, TensorFlow, OpenCV, CUDA, JAX, scikit-learn, scikit-image]
+      - name: Robotics
+        keywords: [Linux, ROS, MuJoCo, Isaac Lab, Eigen3, PCL, GTSAM, FreeRTOS, ACADO]
+      - name: Hardware
+        keywords: [Verilog, VHDL, ModelSim, Quartus, Synopsys, Arduino, DE10 FPGA, LTspice, EasyEDA]
+      - name: Prototyping Tools
+        keywords: [SketchUp, Adobe tools, 3D Printer, Laser Cutter, Oscilloscope, Multimeter, Soldering tool, Lathe, Mill]
