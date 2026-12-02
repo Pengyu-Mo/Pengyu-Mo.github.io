@@ -38,6 +38,7 @@ table {
 a,
 table.table a {
   color: var(--global-theme-color);
+  font-weight: 500; // links read too thin in yellow at the body weight (300)
 
   &:hover {
     color: var(--global-theme-color);

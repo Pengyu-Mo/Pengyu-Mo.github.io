@@ -1,59 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
-  <!-- MPY cyberpunk logo: Cyberpunk 2077 yellow (#FCEE0A) + cyan (#00F0FF) glitch on dark -->
-  <defs>
-    <pattern id="hazard" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <rect width="12" height="24" fill="#FCEE0A" />
-    </pattern>
-    <clipPath id="band">
-      <rect x="0" y="296" width="600" height="26" />
-    </clipPath>
-    <clipPath id="notband">
-      <path d="M0 0h600v296H0zM0 322h600v278H0z" />
-    </clipPath>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="6" result="b" />
-      <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
-    <!-- letter shapes (blocky, chamfered) -->
-    <g id="letters" fill-rule="evenodd">
-      <!-- M -->
-      <polygon points="60,400 60,200 104,200 130,284 156,200 200,200 200,400 164,400 164,266 140,340 120,340 96,266 96,400" />
-      <!-- P with chamfered corner -->
-      <path d="M230 200H348L370 222V310H266V400H230ZM266 236V274H334V236Z" />
-      <!-- Y -->
-      <polygon points="400,200 442,200 470,258 498,200 540,200 488,300 488,400 452,400 452,300" />
-    </g>
-  </defs>
-
-  <!-- background -->
-  <rect width="600" height="600" fill="#0B0B10" />
-
-  <!-- chamfered frame -->
-  <polygon points="40,40 520,40 560,80 560,560 80,560 40,520" fill="none" stroke="#FCEE0A" stroke-width="8" />
-  <polygon points="52,52 514,52 548,86 548,548 86,548 52,514" fill="none" stroke="#00F0FF" stroke-width="2" opacity="0.6" />
-
-  <!-- corner accents -->
-  <polygon points="40,40 120,40 40,120" fill="#FCEE0A" />
-  <polygon points="560,560 480,560 560,480" fill="#FCEE0A" />
-  <rect x="66" y="500" width="120" height="30" fill="url(#hazard)" />
-  <rect x="414" y="70" width="120" height="30" fill="url(#hazard)" />
-
-  <!-- data ticks -->
-  <g fill="#00F0FF">
-    <rect x="66" y="66" width="60" height="6" />
-    <rect x="66" y="80" width="36" height="6" />
-    <rect x="474" y="520" width="60" height="6" />
-    <rect x="498" y="534" width="36" height="6" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+  <!-- MPY wordmark, Cyberpunk 2077 style: wide geometric letters with 45-degree cut corners, no background -->
+  <g fill="#FCEE0A" fill-rule="evenodd" transform="translate(20,40)">
+    <!-- M -->
+    <polygon points="0,200 0,16 16,0 72,0 110,80 148,0 204,0 220,16 220,200 176,200 176,86 134,170 86,170 44,86 44,200" />
+    <!-- P -->
+    <path d="M260 200V16L276 0H404L420 16V124L404 140H304V200ZM304 44V96H376V44Z" />
+    <!-- Y -->
+    <polygon points="440,16 456,0 500,0 530,70 560,0 604,0 620,16 552,136 552,200 508,200 508,136" />
+    <!-- small 2077-style notch cuts -->
+    <polygon points="0,200 0,176 24,200" fill="#000" fill-opacity="0" />
   </g>
-
-  <!-- ghost (cyan) glitch copy -->
-  <use href="#letters" fill="#00F0FF" transform="translate(-8,6)" opacity="0.85" />
-
-  <!-- main letters, with a horizontal glitch band shifted right -->
-  <use href="#letters" fill="#FCEE0A" clip-path="url(#notband)" filter="url(#glow)" />
-  <use href="#letters" fill="#FCEE0A" clip-path="url(#band)" transform="translate(16,0)" />
-
-  <!-- underline bar -->
-  <polygon points="60,430 540,430 540,446 76,446" fill="#FCEE0A" />
-  <rect x="60" y="456" width="200" height="6" fill="#00F0FF" opacity="0.8" />
 </svg>
