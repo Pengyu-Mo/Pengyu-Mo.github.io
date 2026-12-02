@@ -26,7 +26,7 @@ Prior to that, I received my bachelor's degree in Computer Engineering from the 
 
 My research focuses on **humanoid whole-body loco-manipulation**, **control**, and **sim-to-real transfer**. My long-term goal is to build humanoid robots that can move through and interact with everyday environments as capably as people do. Toward this goal, I work on three threads: (1) **large-scale simulation benchmarks and whole-body teleoperation systems** for collecting and evaluating loco-manipulation behaviors across realistic scenes; (2) **physics-based whole-body controllers** that generalize across tasks, terrains, and object interactions; and (3) **learning-based policies that transfer from simulation to real robots**, including visuomotor, vision-language-action, and agentic policies. Previously, I also worked on autonomous embodied data collection, LiDAR SLAM, and trajectory optimization for autonomous vehicles.
 
-Outside of research, I enjoy working out, jiu-jitsu, snowboarding, dancing, and basketball.
+I enjoy working out, jiu-jitsu, snowboarding, dancing, and basketball.
 
 Email: pengyumo [AT] stanford.edu
 
