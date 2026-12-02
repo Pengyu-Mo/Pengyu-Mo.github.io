@@ -74,6 +74,14 @@ ul.task-list input[type="checkbox"] {
   margin-left: 1rem;
 }
 
+// Lift the profile photo so it sits closer to the page title on wider screens
+@media (min-width: 576px) {
+  .profile.float-right,
+  .profile.float-left {
+    margin-top: -1.5rem;
+  }
+}
+
 // Smaller social icons shown under the profile photo (see _layouts/about.liquid)
 .profile .social.profile-social {
   margin-top: 0.25rem;

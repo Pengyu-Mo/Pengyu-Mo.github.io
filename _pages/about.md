@@ -8,9 +8,8 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>353 Jane Stanford Way</p>
-    <p>Stanford, CA 94305</p>
+  # more_info: > # optional lines shown under the photo, e.g. an address
+  #   <p>Stanford, CA</p>
 
 selected_papers: false # set to true to show papers marked selected={true} in _bibliography/papers.bib on the home page
 social: true # includes social icons at the bottom of the page
