@@ -144,10 +144,10 @@ cv:
 
     Publications:
       - title: "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence"
-        publisher: "Pengyu Mo*, Po-Yun Cheng*, Chao-Chin Cheng*, Yu-Wei Lin*, Junying Wang, Evans Han, Peter Xu, Shaofeng Yin, Yue Wang, Ruohan Zhang, Yanjie Ze, Karen Liu, Jiajun Wu. Robotics: Science and Systems (RSS), 2027. Under review."
+        publisher: "Robotics: Science and Systems (RSS), 2027. Under review."
         date: 2027
       - title: "WILD: Whole-Body Interaction Learned Beyond Demonstrations"
-        publisher: "Dixuan Lin, Chen Tessler, Pengyu Mo, Yu Ding, Yingruo Fan, Selim Engin, Akira Nakamura, Karen Liu, Guy Tevet. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027. Under review."
+        publisher: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027. Under review."
         date: 2027
       - title: "Overcoming Distribution Shifts with Autonomous Embodied Data Collection"
         publisher: "Pengyu Mo, Saimai Lau, Jensen Gao, Dorsa Sadigh, Jennifer Grannen. ICRA 2026 Workshop on Beyond Teleoperation: Learning from Diverse Human and Simulation Data. Poster."
