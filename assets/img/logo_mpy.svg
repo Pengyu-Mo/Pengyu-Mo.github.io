@@ -1,13 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
-  <!-- MPY wordmark, Cyberpunk 2077 style: wide geometric letters with 45-degree cut corners, no background -->
-  <g fill="#FCEE0A" fill-rule="evenodd" transform="translate(20,40)">
-    <!-- M -->
-    <polygon points="0,200 0,16 16,0 72,0 110,80 148,0 204,0 220,16 220,200 176,200 176,86 134,170 86,170 44,86 44,200" />
-    <!-- P -->
-    <path d="M260 200V16L276 0H404L420 16V124L404 140H304V200ZM304 44V96H376V44Z" />
-    <!-- Y -->
-    <polygon points="440,16 456,0 500,0 530,70 560,0 604,0 620,16 552,136 552,200 508,200 508,136" />
-    <!-- small 2077-style notch cuts -->
-    <polygon points="0,200 0,176 24,200" fill="#000" fill-opacity="0" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320">
+  <!-- MPY wordmark in the Cyberpunk 2077 logo style: slanted, jagged yellow letters wrapped in a thick black outline -->
+  <defs>
+    <g id="mpy">
+      <!-- M -->
+      <path d="M30 40 L96 40 L134 128 L172 40 L238 40 L256 236 L212 236 L200 108 L158 196 L110 196 L70 108 L62 236 L10 276 L14 236 Z" />
+      <!-- P -->
+      <path d="M292 40 L436 40 L478 56 L462 150 L418 176 L342 176 L334 236 L302 282 L284 236 Z M344 84 L414 84 L410 136 L352 136 Z" fill-rule="evenodd" />
+      <!-- Y -->
+      <path d="M486 32 L566 40 L608 118 L650 40 L760 10 L636 170 L626 236 L580 236 L588 170 Z" />
+    </g>
+  </defs>
+  <g transform="translate(70,12) skewX(-14)">
+    <!-- depth layer -->
+    <use href="#mpy" transform="translate(7,7)" fill="#111" stroke="#111" stroke-width="20" stroke-linejoin="miter" stroke-miterlimit="10" />
+    <!-- outlined yellow letters -->
+    <use href="#mpy" fill="#FCEE0A" stroke="#111" stroke-width="18" stroke-linejoin="miter" stroke-miterlimit="10" paint-order="stroke fill" />
   </g>
 </svg>
