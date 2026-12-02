@@ -26,7 +26,7 @@ Prior to that, I received my bachelor's degree in Computer Engineering from the 
 
 My research focuses on **humanoid whole-body loco-manipulation**, **control**, and **sim-to-real transfer**.
 
-Outside of research, I enjoy working out, jiu-jitsu, snowboarding, and basketball.
+Outside of research, I enjoy working out, jiu-jitsu, snowboarding, dancing, and basketball.
 
 Email: pengyumo [AT] stanford.edu
 
