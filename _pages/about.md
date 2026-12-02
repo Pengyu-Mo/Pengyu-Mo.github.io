@@ -23,7 +23,7 @@ announcements:
 I am a Master's student in Electrical Engineering at [Stanford University](https://www.stanford.edu/), working as a graduate research assistant in the [Stanford Vision and Learning Lab](https://svl.stanford.edu/) with [Prof. Jiajun Wu](https://jiajunwu.com/) and [Prof. Karen Liu](https://profiles.stanford.edu/c-karen-liu).
 Prior to that, I received my bachelor's degree in Computer Engineering from the [Georgia Institute of Technology](https://www.gatech.edu/).
 
-My research focuses on **humanoid whole-body loco-manipulation**, **control**, and **sim-to-real transfer**, with the long-term goal of building humanoid robots that can move and interact in everyday environments as capably as people do.
+My research focuses on **humanoid whole-body loco-manipulation**, **control**, and **sim-to-real transfer**, with the long-term goal of building humanoid robots that can move and interact in everyday environments as capably as humans do.
 
 I enjoy working out, jiu-jitsu, snowboarding, dancing, and basketball.
 

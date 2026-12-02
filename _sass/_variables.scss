@@ -23,6 +23,9 @@ $light-purple-color: color.adjust($purple-color, $lightness: 25%);
 $pink-color: #f92080 !default;
 $pink-color-light: #ffdddd !default;
 $yellow-color: #efcc00 !default;
+$cp-yellow-color: #fcee0a !default; // Cyberpunk 2077 yellow (links in dark mode)
+$cp-yellow-dark-color: #b89f00 !default; // darker variant for links in light mode
+$cp-yellow-light-color: #fff68a !default; // hover in dark mode
 
 $grey-color: #828282 !default;
 $grey-color-light: color.adjust($grey-color, $lightness: 40%);
