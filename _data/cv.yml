@@ -141,23 +141,6 @@ cv:
           - "Assisted students on their prototyping projects, including project design, coding problems, hardware integrations, and tool usage."
           - "Gave lectures on programming, microcontrollers, circuit design, and the use of prototyping tools."
 
-    Publications:
-      - title: "BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence"
-        publisher: "Robotics: Science and Systems (RSS), 2027. Under review."
-        date: 2027
-      - title: "WILD: Whole-Body Interaction Learned Beyond Demonstrations"
-        publisher: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027. Under review."
-        date: 2027
-      - title: "Overcoming Distribution Shifts with Autonomous Embodied Data Collection"
-        publisher: "Pengyu Mo, Saimai Lau, Jensen Gao, Dorsa Sadigh, Jennifer Grannen. ICRA 2026 Workshop on Beyond Teleoperation: Learning from Diverse Human and Simulation Data. Poster."
-        date: 2026
-      - title: "Robust High-Precision LiDAR Localization in Construction Environments"
-        publisher: "Andrew Yarovoi, Pengyu Mo, Yong K. Cho. International Symposium on Automation and Robotics in Construction (ISARC), 2024. Oral."
-        date: 2024
-      - title: "Sidewalk ADA Design and Anomaly Condition Assessment Using GoPro Vibration Data"
-        publisher: "Pengyu Mo, Geyu Lyu, Huiying Fan, Ziming Liu, Angshuman Guin, Randall Guensler. 27th IEEE International Conference on Intelligent Transportation Systems (ITSC), 2024. Poster."
-        date: 2024
-
     Projects:
       - name: Door Opener and Holder Robot for People with Mobility Disabilities
         summary: "Project Team Lead (Advisor - Prof. Patricio A. Vela), Georgia Tech, Jan 2024 - Dec 2024"
