@@ -409,14 +409,9 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-biped-robot",
-          title: 'Biped Robot',
-          description: "A custom-built biped robot that achieves a stable walking gait with inverse kinematics and trajectory optimization.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/biped_robot/";
-            },},{id: "projects-door-opener-and-holder-robot",
-          title: 'Door Opener and Holder Robot',
-          description: "A cane robot that opens and holds heavily damped doors for people with mobility disabilities. Best Overall ECE Capstone Project, Georgia Tech.",
+          section: "News",},{id: "projects-doortle-bot-a-door-opener-and-holder-robot-for-people-with-mobility-disabilities",
+          title: 'Doortle Bot: A Door Opener and Holder Robot for People with Mobility Disabilities...',
+          description: "A cane robot that automatically opens and holds heavily damped doors, enabling a safe and convenient pass for people with mobility disabilities.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/door_opener_robot/";
             },},{id: "teachings-data-science-fundamentals",
