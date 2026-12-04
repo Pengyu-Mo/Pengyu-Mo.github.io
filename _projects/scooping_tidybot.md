@@ -2,7 +2,7 @@
 layout: page
 title: "Agentic Bimanual Granular Scooping TidyBot"
 description: A bimanual mobile robot that perceives objects through RGB-D sensing, plans 6-DOF grasps, navigates autonomously, and scoops granular materials with coordinated two-arm control, orchestrated by an LLM-powered controller for voice-driven interaction.
-abbr: ME 326 2026
+abbr: CS 339R 2026
 img: assets/img/projects/scooping_tidybot.jpg
 website: https://alazc.github.io/scooping/
 code: https://github.com/saimlau/wi26me326team2

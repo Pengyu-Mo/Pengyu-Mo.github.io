@@ -55,6 +55,7 @@ cv:
       - company: Sony Corporation of America
         position: Research Intern
         location: San Mateo, CA
+        logo: assets/img/cv/sony.png
         start_date: 2026-06
         end_date: 2026-11
         summary: "**Generalized Humanoid Whole-Body Controllers**"
@@ -65,6 +66,7 @@ cv:
       - company: Quantum Signal AI (Subsidiary of Ford)
         position: Research Engineering Intern
         location: Saline, MI
+        logo: assets/img/cv/qsai.png
         start_date: 2024-05
         end_date: 2024-08
         highlights:
