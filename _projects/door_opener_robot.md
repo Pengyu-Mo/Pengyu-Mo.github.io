@@ -1,7 +1,12 @@
 ---
 layout: page
-title: Door Opener and Holder Robot
-description: A cane robot that opens and holds heavily damped doors for people with mobility disabilities. Best Overall ECE Capstone Project, Georgia Tech.
+title: "Doortle Bot: A Door Opener and Holder Robot for People with Mobility Disabilities"
+description: A cane robot that automatically opens and holds heavily damped doors, enabling a safe and convenient pass for people with mobility disabilities.
+abbr: Capstone 2024
+role: Project Team Lead (Advisor - Prof. Patricio A. Vela)
+affiliation: Georgia Institute of Technology
+period: Jan 2024 - Dec 2024
+award: Best Overall ECE Capstone Project
 importance: 1
 category: work
 ---
