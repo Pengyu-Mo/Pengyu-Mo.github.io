@@ -11,7 +11,7 @@ profile:
   # more_info: > # optional lines shown under the photo, e.g. an address
   #   <p>Stanford, CA</p>
 
-selected_papers: false # set to true to show papers marked selected={true} in _bibliography/papers.bib on the home page
+selected_papers: true # set to true to show papers marked selected={true} in _bibliography/papers.bib on the home page
 social: true # includes social icons at the bottom of the page
 
 announcements:
