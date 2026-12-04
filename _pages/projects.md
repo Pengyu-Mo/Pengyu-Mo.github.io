@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Transferable and Scalable RL for Robotics
-nav: false
+description: Selected robotics projects
+nav: true
 nav_order: 3
-display_categories: [RL towards General Intelligence, Transferable RL, Scalable RL]
+# display_categories: [work, fun] # uncomment (and set enable_project_categories: true in _config.yml) to group projects by category
 horizontal: false
 ---
 
