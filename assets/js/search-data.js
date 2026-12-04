@@ -414,6 +414,11 @@ ninja.data = [{
           description: "A cane robot that automatically opens and holds heavily damped doors, enabling a safe and convenient pass for people with mobility disabilities.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/door_opener_robot/";
+            },},{id: "projects-agentic-bimanual-granular-scooping-tidybot",
+          title: 'Agentic Bimanual Granular Scooping TidyBot',
+          description: "A bimanual mobile robot that perceives objects through RGB-D sensing, plans 6-DOF grasps, navigates autonomously, and scoops granular materials with coordinated two-arm control, orchestrated by an LLM-powered controller for voice-driven interaction.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/scooping_tidybot/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
