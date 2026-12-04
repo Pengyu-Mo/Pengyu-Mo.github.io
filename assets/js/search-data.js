@@ -479,6 +479,13 @@ ninja.data = [{
           window.open("https://www.linkedin.com/in/pengyu-mo", "_blank");
         },
       },{
+        id: 'social-instagram',
+        title: 'Instagram',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://instagram.com/pengyu_mo_", "_blank");
+        },
+      },{
       id: 'light-theme',
       title: 'Change theme to light',
       description: 'Change the theme of the site to Light',
