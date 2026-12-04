@@ -41,6 +41,7 @@ cv:
 
       - institution: University of Wisconsin - Madison (Transferred)
         location: Madison, WI, USA
+        logo: assets/img/cv/wisc.png
         url: https://www.wisc.edu/
         area: Computer Engineering & Computer Science (Minor in Math)
         studyType: Undergraduate
