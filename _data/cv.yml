@@ -133,8 +133,9 @@ cv:
         location: Atlanta, GA
         start_date: 2023-01
         end_date: 2024-12
+        summary: "**ECE 2035 Programming Hardware and Software System**"
         highlights:
-          - "ECE course on MIPS assembly language, C programming, and embedded systems with 2 major projects."
+          - "Course on MIPS assembly language, C programming, and embedded systems with 2 major projects."
           - "Mentored over 200 students during open office hours and assisted with grading assignments and lab work."
 
       - company: UW-Madison Grainger Engineering Design + Innovation Lab (Makerspace)
