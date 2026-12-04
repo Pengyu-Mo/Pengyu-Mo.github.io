@@ -15,6 +15,21 @@ table.table-cv {
   }
 }
 
+// center the date badge, logo, and location in the left column of CV entries
+.date-column table.table-cv {
+  width: 100%;
+
+  td {
+    text-align: center;
+  }
+
+  img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 a.btncv {
   color: var(--global-text-color) !important;
   border: 1px solid var(--global-text-color) !important;
