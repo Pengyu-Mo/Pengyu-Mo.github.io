@@ -18,6 +18,7 @@ cv:
     Education:
       - institution: Stanford University
         location: Stanford, CA, USA
+        logo: assets/img/cv/stanford.png
         url: https://www.stanford.edu/
         area: Electrical Engineering
         studyType: M.S.
@@ -28,6 +29,7 @@ cv:
 
       - institution: Georgia Institute of Technology
         location: Atlanta, GA, USA
+        logo: assets/img/cv/gatech.png
         url: https://www.gatech.edu/
         area: Computer Engineering (Minor in Robotics)
         studyType: B.S.
@@ -140,18 +142,6 @@ cv:
         highlights:
           - "Assisted students on their prototyping projects, including project design, coding problems, hardware integrations, and tool usage."
           - "Gave lectures on programming, microcontrollers, circuit design, and the use of prototyping tools."
-
-    Projects:
-      - name: Door Opener and Holder Robot for People with Mobility Disabilities
-        summary: "Project Team Lead (Advisor - Prof. Patricio A. Vela), Georgia Tech, Jan 2024 - Dec 2024"
-        highlights:
-          - "Led a team of 5 students to design a cane robot that can automatically open and hold heavily damped doors, enabling a safe and convenient pass for people with mobility disabilities."
-          - "Responsible for the mechanical design and feedback control system design for the robot."
-          - "Awarded Best Overall Capstone Project for Electrical and Computer Engineering with a $1000 prize."
-      - name: Biped Robot
-        summary: "Georgia Tech, Aug 2023 - Dec 2024"
-        highlights:
-          - "Achieved a stable walking gait on a custom-built biped robot using inverse kinematics and trajectory optimization in Python."
 
     Awards:
       - title: Best Overall Capstone Project, Electrical and Computer Engineering
