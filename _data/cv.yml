@@ -51,6 +51,27 @@ cv:
           - "GPA: 3.938/4.0"
           - "Dean's List: Fall 2020 - Spring 2022"
 
+    Work Experience:
+      - company: Sony Corporation of America
+        position: Research Intern
+        location: San Mateo, CA
+        start_date: 2026-06
+        end_date: 2026-11
+        summary: "**Generalized Humanoid Whole-Body Controllers**"
+        highlights:
+          - "Trained a unified physics-based controller for agentic whole-body control across diverse terrains using Residual Force Control (RFC), MaskedMimic, and a large-scale human motion dataset in Isaac Lab."
+          - "Created a humanoid-object interaction motion data synthesis pipeline using optimization and AI agents to generate motion data and target object trajectories using reference data from OMOMO and GRAB and objects from Objaverse."
+
+      - company: Quantum Signal AI (Subsidiary of Ford)
+        position: Research Engineering Intern
+        location: Saline, MI
+        start_date: 2024-05
+        end_date: 2024-08
+        highlights:
+          - "Developed signal parsers for lux sensor, RYCy camera, and dash camera signals through vehicle CAN and LIN buses."
+          - "Developed a vision-based nighttime vehicle headlight detection algorithm using YOLOv8 with transfer learning and classical computer vision methods in OpenCV, achieving an accuracy of over 95%."
+          - "Developed a vision-based light sensor that uses anomaly detection and LSTM to replace the traditional on-vehicle light sensor and cut the additional sensor cost."
+
     Research Experience:
       - company: Stanford Vision and Learning Lab (SVL), Stanford University
         position: Graduate Research Assistant (Advisors - Prof. Jiajun Wu & Prof. Karen Liu)
@@ -105,27 +126,6 @@ cv:
         highlights:
           - "Implemented a path planning algorithm for race cars to generate a time-minimum trajectory with nonlinear optimization in Python, with a custom-built Python simulator with visualization and GUI."
           - "The algorithm minimizes the overall curvature of the path under the constraints of the vehicle dynamics, tire model, and track boundaries."
-
-    Work Experience:
-      - company: Sony Corporation of America
-        position: Research Intern
-        location: San Mateo, CA
-        start_date: 2026-06
-        end_date: 2026-11
-        summary: "**Generalized Humanoid Whole-Body Controllers**"
-        highlights:
-          - "Trained a unified physics-based controller for agentic whole-body control across diverse terrains using Residual Force Control (RFC), MaskedMimic, and a large-scale human motion dataset in Isaac Lab."
-          - "Created a humanoid-object interaction motion data synthesis pipeline using optimization and AI agents to generate motion data and target object trajectories using reference data from OMOMO and GRAB and objects from Objaverse."
-
-      - company: Quantum Signal AI (Subsidiary of Ford)
-        position: Research Engineering Intern
-        location: Saline, MI
-        start_date: 2024-05
-        end_date: 2024-08
-        highlights:
-          - "Developed signal parsers for lux sensor, RYCy camera, and dash camera signals through vehicle CAN and LIN buses."
-          - "Developed a vision-based nighttime vehicle headlight detection algorithm using YOLOv8 with transfer learning and classical computer vision methods in OpenCV, achieving an accuracy of over 95%."
-          - "Developed a vision-based light sensor that uses anomaly detection and LSTM to replace the traditional on-vehicle light sensor and cut the additional sensor cost."
 
     Teaching Experience:
       - company: Georgia Tech ECE Department
