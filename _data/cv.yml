@@ -1,5 +1,5 @@
 # This file drives the /cv/ page (cv_format: rendercv in _pages/cv.md).
-# Keep it in sync with assets/pdf/Pengyu_Mo_CV.pdf.
+# Source of truth for the CV shown on the site (no PDF is published).
 cv:
   name: Pengyu Mo
   label: M.S. Student in Electrical Engineering
@@ -7,7 +7,6 @@ cv:
   phone:
   location: Stanford, California
   image: ""
-  summary: M.S. student in Electrical Engineering at Stanford University and graduate research assistant in the Stanford Vision and Learning Lab, advised by Prof. Jiajun Wu and Prof. Karen Liu. Research on humanoid whole-body loco-manipulation, control, and sim-to-real transfer.
 
   social_networks:
     - network: GitHub
