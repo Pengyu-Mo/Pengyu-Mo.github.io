@@ -409,7 +409,12 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-doortle-bot-a-door-opener-and-holder-robot-for-people-with-mobility-disabilities",
+          section: "News",},{id: "projects-mini-basketball-arcade-machine",
+          title: 'Mini Basketball Arcade Machine',
+          description: "A tabletop basketball arcade game built from scratch with an Arduino Mega, a motor-driven moving hoop, a servo catapult, ultrasonic score detection, and a laser-cut, 3D-printed enclosure.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/basketball_arcade/";
+            },},{id: "projects-doortle-bot-a-door-opener-and-holder-robot-for-people-with-mobility-disabilities",
           title: 'Doortle Bot: A Door Opener and Holder Robot for People with Mobility Disabilities...',
           description: "A cane robot that automatically opens and holds heavily damped doors, enabling a safe and convenient pass for people with mobility disabilities.",
           section: "Projects",handler: () => {
@@ -419,6 +424,11 @@ ninja.data = [{
           description: "A bimanual mobile robot that perceives objects through RGB-D sensing, plans 6-DOF grasps, navigates autonomously, and scoops granular materials with coordinated two-arm control, orchestrated by an LLM-powered controller for voice-driven interaction.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/scooping_tidybot/";
+            },},{id: "projects-vr-dart-game-natural-tossing-interaction-via-hand-tracking",
+          title: 'VR Dart Game: Natural Tossing Interaction via Hand Tracking',
+          description: "A controller-free VR darts game on Meta Quest 3, built in Unity. Players pinch to hold a dart and throw it with a bare-hand motion; release velocity is estimated from recent hand motion for a natural, responsive throw.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/vr_darts/";
             },},{id: "teachings-data-science-fundamentals",
           title: 'Data Science Fundamentals',
           description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
