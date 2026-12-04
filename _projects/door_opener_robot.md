@@ -10,7 +10,7 @@ role: Project Team Lead (Advisor - Prof. Patricio A. Vela)
 affiliation: Georgia Institute of Technology
 period: Jan 2024 - Dec 2024
 award: Best Overall ECE Capstone Project
-importance: 1
+importance: 2
 category: work
 ---
 
