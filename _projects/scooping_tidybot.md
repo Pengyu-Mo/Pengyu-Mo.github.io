@@ -9,7 +9,7 @@ code: https://github.com/saimlau/wi26me326team2
 role: Alaz Cig, Edward Lee, Haoyue Xiao, Jeffery Cai, Pengyu Mo, Saimai Lau, Zeyi Liu, Zhanyi Sun (listed alphabetically)
 affiliation: Collaborative Robotics (ME 326), Stanford University
 period: Winter 2026
-importance: 1
+importance: 2
 category: work
 ---
 

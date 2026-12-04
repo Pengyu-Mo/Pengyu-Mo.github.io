@@ -9,7 +9,7 @@ nav_order: 3
 
 <!-- _pages/projects.md -->
 <!-- Projects are listed in the same style as the publications page. Each entry lives in _projects/ and
-     supports the front matter fields: abbr, img, role, affiliation, period, award, website, code, news, importance. -->
+     supports the front matter fields: abbr, img, role, affiliation, period, award, website, code, news, video, poster, importance. -->
 
 <div class="publications">
   <ol class="bibliography">
@@ -48,6 +48,12 @@ nav_order: 3
               {% endif %}
               {% if project.news %}
                 <a href="{{ project.news }}" class="btn btn-sm z-depth-0" role="button">News</a>
+              {% endif %}
+              {% if project.video %}
+                <a href="{{ project.video }}" class="btn btn-sm z-depth-0" role="button">Video</a>
+              {% endif %}
+              {% if project.poster %}
+                <a href="{{ project.poster | relative_url }}" class="btn btn-sm z-depth-0" role="button">Poster</a>
               {% endif %}
             </div>
           </div>
