@@ -33,7 +33,7 @@
           loop
           playsinline
           disablepictureinpicture
-          poster="{{ '/assets/img/bg/robot_workshop.webp' | relative_url }}"
+          poster="{{ '/assets/img/bg/night_scene_poster.webp' | relative_url }}"
         >
           {% if night_webm == 'true' %}<source src="{{ '/assets/video/night_scene.webm' | relative_url }}" type="video/webm">{% endif %}
           {% if night_mp4 == 'true' %}<source src="{{ '/assets/video/night_scene.mp4' | relative_url }}" type="video/mp4">{% endif %}
@@ -54,8 +54,8 @@
           <div class="night-scene__sweep"></div>
           <div class="night-scene__dust"></div>
         </div>
+        <div class="night-scene__flicker"></div>
       {% endif %}
-      <div class="night-scene__flicker"></div>
       <div class="night-scene__dim"></div>
     </div>
 
