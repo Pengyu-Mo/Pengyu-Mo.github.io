@@ -66,21 +66,12 @@ html[data-theme="dark"] {
   }
 
   // --- looping video background, when one has been generated ------------------
-  // the whole frame is always visible (letterboxed); the bars are filled with a
-  // blurred, enlarged copy of the poster frame so they never read as black bands
-  .night-scene__fill {
-    inset: -40px;
-    background-size: cover;
-    background-position: center;
-    filter: blur(28px) brightness(0.8);
-  }
-
   .night-scene__video {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
     object-position: center;
   }
 
