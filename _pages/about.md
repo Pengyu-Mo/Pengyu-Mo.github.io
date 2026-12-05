@@ -29,4 +29,3 @@ Outside of research, I enjoy working out, jiu-jitsu, snowboarding, dancing, and 
 
 Email: pengyumo [AT] stanford.edu
 
----
