@@ -270,6 +270,7 @@ html[data-theme="dark"] {
 
   // --- content sits on a frosted-glass panel, nav gets the same treatment -------
   .container[role="main"] {
+    max-width: calc(#{v.$max-content-width} - 60px);
     background-color: rgba(18, 18, 22, 0.55);
     backdrop-filter: blur(6px);
     -webkit-backdrop-filter: blur(6px);
