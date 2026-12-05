@@ -19,9 +19,36 @@
   <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
     <!-- Animated night-mode background (only rendered in dark theme, see _sass/_night-scene.scss) -->
     <div class="night-scene" aria-hidden="true">
-      <div class="night-scene__image" style="background-image: url('{{ '/assets/img/bg/robot_workshop.webp' | relative_url }}')"></div>
-      <div class="night-scene__rain"></div>
-      <div class="night-scene__glow"></div>
+      <div class="night-scene__stage" style="--scene-img: url('{{ '/assets/img/bg/robot_workshop.webp' | relative_url }}')">
+        <div class="night-scene__image"></div>
+        <div class="night-scene__window">
+          <div class="night-scene__car night-scene__car--1"></div>
+          <div class="night-scene__car night-scene__car--2"></div>
+          <div class="night-scene__car night-scene__car--3"></div>
+          <div class="night-scene__car night-scene__car--4"></div>
+          <div class="night-scene__rain"></div>
+        </div>
+        <div class="night-scene__street">
+          <div class="night-scene__walker night-scene__walker--1">
+            <span class="umbrella"></span><span class="body"></span><span class="leg leg--l"></span><span class="leg leg--r"></span>
+          </div>
+          <div class="night-scene__walker night-scene__walker--2">
+            <span class="umbrella"></span><span class="body"></span><span class="leg leg--l"></span><span class="leg leg--r"></span>
+          </div>
+          <div class="night-scene__walker night-scene__walker--3">
+            <span class="umbrella"></span><span class="body"></span><span class="leg leg--l"></span><span class="leg leg--r"></span>
+          </div>
+        </div>
+        <div class="night-scene__cut night-scene__cut--arm"><div></div></div>
+        <div class="night-scene__cut night-scene__cut--robot-left"><div></div></div>
+        <div class="night-scene__cut night-scene__cut--robot-right"><div></div></div>
+        <div class="night-scene__cut night-scene__cut--hand"><div></div></div>
+        <div class="night-scene__spark"></div>
+        <div class="night-scene__glow"></div>
+        <div class="night-scene__neon"></div>
+        <div class="night-scene__sweep"></div>
+        <div class="night-scene__dust"></div>
+      </div>
       <div class="night-scene__flicker"></div>
       <div class="night-scene__dim"></div>
     </div>
