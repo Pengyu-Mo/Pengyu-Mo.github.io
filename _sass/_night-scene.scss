@@ -1,0 +1,191 @@
+/*******************************************************************************
+ * Night scene: animated cyberpunk robot-workshop background for dark mode.
+ * Pure CSS "live wallpaper": slow camera drift, rain on the windows,
+ * breathing neon/lamp glow, and a faint light flicker.
+ ******************************************************************************/
+
+@use "variables" as v;
+
+.night-scene {
+  display: none;
+}
+
+html[data-theme="dark"] {
+  // the canvas gets the dark color; the body must be transparent so the fixed scene shows through
+  background-color: v.$grey-color-dark;
+
+  body {
+    background-color: transparent;
+  }
+
+  .night-scene {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+
+    > div {
+      position: absolute;
+      inset: 0;
+    }
+  }
+
+  // --- the picture, slowly drifting like a Wallpaper Engine scene --------------
+  .night-scene__image {
+    background-size: cover;
+    background-position: center 40%;
+    background-repeat: no-repeat;
+    transform-origin: 50% 55%;
+    will-change: transform;
+    animation: night-scene-drift 48s ease-in-out infinite alternate;
+  }
+
+  // --- rain streaks on the window side (left) ---------------------------------
+  .night-scene__rain {
+    opacity: 0.35;
+    background-image:
+      repeating-linear-gradient(100deg, transparent 0 7px, rgba(190, 230, 255, 0.28) 7px 8px, transparent 8px 19px),
+      repeating-linear-gradient(100deg, transparent 0 13px, rgba(255, 255, 255, 0.18) 13px 14px, transparent 14px 37px);
+    background-size:
+      100% 160px,
+      100% 260px;
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 22%, rgba(0, 0, 0, 0) 48%);
+    -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 22%, rgba(0, 0, 0, 0) 48%);
+    animation: night-scene-rain 1.6s linear infinite;
+  }
+
+  // --- warm lamp glow and cold neon, breathing in and out ----------------------
+  .night-scene__glow {
+    mix-blend-mode: screen;
+    background:
+      radial-gradient(42% 32% at 50% 8%, rgba(255, 170, 70, 0.55), transparent 70%),
+      radial-gradient(28% 40% at 86% 55%, rgba(255, 150, 60, 0.4), transparent 70%),
+      radial-gradient(34% 55% at 10% 45%, rgba(60, 220, 255, 0.35), transparent 70%),
+      radial-gradient(20% 30% at 18% 30%, rgba(255, 70, 200, 0.3), transparent 70%);
+    opacity: 0.4;
+    animation: night-scene-breathe 7s ease-in-out infinite;
+  }
+
+  // --- faint flicker, like an old fluorescent tube ------------------------------
+  .night-scene__flicker {
+    background: #000;
+    opacity: 0;
+    animation: night-scene-flicker 11s steps(1, end) infinite;
+  }
+
+  // --- darken a little so the text stays readable -------------------------------
+  .night-scene__dim {
+    background: linear-gradient(to bottom, rgba(10, 10, 14, 0.55), rgba(10, 10, 14, 0.42) 40%, rgba(10, 10, 14, 0.6));
+  }
+
+  // --- content sits on a frosted-glass panel, nav gets the same treatment -------
+  .container[role="main"] {
+    background-color: rgba(22, 22, 26, 0.78);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 14px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  }
+
+  .navbar {
+    background-color: rgba(22, 22, 26, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    opacity: 1;
+  }
+
+  @media (max-width: 575.98px) {
+    .container[role="main"] {
+      padding-left: 1rem;
+      padding-right: 1rem;
+      border-radius: 10px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .night-scene__image,
+    .night-scene__rain,
+    .night-scene__glow,
+    .night-scene__flicker {
+      animation: none;
+    }
+  }
+}
+
+@keyframes night-scene-drift {
+  0% {
+    transform: scale(1.06) translate3d(-0.8%, 0.4%, 0);
+  }
+
+  50% {
+    transform: scale(1.1) translate3d(0.6%, -0.6%, 0);
+  }
+
+  100% {
+    transform: scale(1.07) translate3d(1%, 0.5%, 0);
+  }
+}
+
+@keyframes night-scene-rain {
+  from {
+    background-position:
+      0 0,
+      0 0;
+  }
+
+  to {
+    background-position:
+      -28px 160px,
+      -46px 260px;
+  }
+}
+
+@keyframes night-scene-breathe {
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes night-scene-flicker {
+  0%,
+  91%,
+  100% {
+    opacity: 0;
+  }
+
+  92% {
+    opacity: 0.06;
+  }
+
+  93% {
+    opacity: 0;
+  }
+
+  94.5% {
+    opacity: 0.09;
+  }
+
+  95% {
+    opacity: 0;
+  }
+
+  97% {
+    opacity: 0.04;
+  }
+
+  97.5% {
+    opacity: 0;
+  }
+}

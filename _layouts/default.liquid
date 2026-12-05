@@ -17,6 +17,15 @@
 
   <!-- Body -->
   <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
+    <!-- Animated night-mode background (only rendered in dark theme, see _sass/_night-scene.scss) -->
+    <div class="night-scene" aria-hidden="true">
+      <div class="night-scene__image" style="background-image: url('{{ '/assets/img/bg/robot_workshop.webp' | relative_url }}')"></div>
+      <div class="night-scene__rain"></div>
+      <div class="night-scene__glow"></div>
+      <div class="night-scene__flicker"></div>
+      <div class="night-scene__dim"></div>
+    </div>
+
     <!-- Header -->
     {% include header.liquid %}
 
