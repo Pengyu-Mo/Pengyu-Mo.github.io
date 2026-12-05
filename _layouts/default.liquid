@@ -26,6 +26,7 @@
     {% capture night_webm %}{% file_exists assets/video/night_scene.webm %}{% endcapture %}
     <div class="night-scene" aria-hidden="true">
       {% if night_mp4 == 'true' or night_webm == 'true' %}
+        <div class="night-scene__fill" style="background-image: url('{{ '/assets/img/bg/night_scene_poster.webp' | relative_url }}')"></div>
         <video
           class="night-scene__video"
           autoplay
