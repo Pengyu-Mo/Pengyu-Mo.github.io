@@ -42,6 +42,29 @@
             <source src="{{ '/assets/video/night_scene.mp4' | relative_url | file_cache_bust }}" type="video/mp4">
           {% endif %}
         </video>
+        <script>
+          // Keep the background loop running: browsers pause autoplay videos when the tab is
+          // hidden, after power-saving kicks in, or when the element was display:none while the
+          // page was in light mode. Resume whenever that happens.
+          (function () {
+            var v = document.querySelector(".night-scene__video");
+            if (!v) return;
+            var resume = function () {
+              if (v.paused && !v.ended) {
+                var p = v.play();
+                if (p && p.catch) p.catch(function () {});
+              }
+            };
+            ["visibilitychange", "focus", "pageshow"].forEach(function (e) {
+              (e === "visibilitychange" ? document : window).addEventListener(e, resume);
+            });
+            v.addEventListener("pause", function () { setTimeout(resume, 200); });
+            v.addEventListener("ended", resume);
+            v.addEventListener("stalled", function () { setTimeout(resume, 1000); });
+            v.addEventListener("error", function () { v.load(); resume(); }, true);
+            setInterval(resume, 2000);
+          })();
+        </script>
       {% else %}
         <div class="night-scene__stage" style="--scene-img: url('{{ '/assets/img/bg/robot_workshop.webp' | relative_url }}')">
           <div class="night-scene__image"></div>
