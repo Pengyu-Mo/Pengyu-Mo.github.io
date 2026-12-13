@@ -263,15 +263,15 @@ html[data-theme="dark"] {
     animation: night-scene-flicker 9s steps(1, end) infinite;
   }
 
-  // --- darken a little so the text stays readable -------------------------------
-  .night-scene__dim {
+  // Only the animated still needs a full-screen tint. The video is already graded.
+  .night-scene__stage ~ .night-scene__dim {
     background: linear-gradient(to bottom, rgba(10, 10, 14, 0.38), rgba(10, 10, 14, 0.26) 40%, rgba(10, 10, 14, 0.45));
   }
 
   // --- content sits on a frosted-glass panel, nav gets the same treatment -------
   .container[role="main"] {
     max-width: calc(#{v.$max-content-width} - 60px);
-    background-color: rgba(18, 18, 22, 0.55);
+    background-color: rgba(18, 18, 22, 0.7);
     backdrop-filter: blur(6px);
     -webkit-backdrop-filter: blur(6px);
     border: 1px solid rgba(255, 255, 255, 0.08);
