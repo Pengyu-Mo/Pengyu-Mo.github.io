@@ -25,7 +25,7 @@ Thanks to [Yanjie Ze](https://yanjieze.com/) for his great mentorship.
 Prior to that, I received my bachelor's degree in Computer Engineering from the [Georgia Institute of Technology](https://www.gatech.edu/).
 
 My research focuses on **humanoid loco-manipulation**, **whole-body control**, and **real-to-sim-to-real transfer**.
-I am building the **System 0 infrastructure for agentic humanoids**.
+I build **System 0 infrastructure for agentic humanoids**.
 
 Outside of research, I enjoy working out, jiu-jitsu, snowboarding, dancing, and basketball.
 
